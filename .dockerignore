@@ -1,0 +1,6 @@
+.git
+.env
+charts/
+models/
+data/
+**/__pycache__
